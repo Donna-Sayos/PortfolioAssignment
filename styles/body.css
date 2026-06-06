@@ -1,0 +1,9 @@
+.portfolioContainer {
+    background-color: #f7f7f7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+main {
+    background-color: #f7f7f7;
+    padding: 0px 20px;
+}
