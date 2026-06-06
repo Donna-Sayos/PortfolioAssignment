@@ -9,7 +9,7 @@
         <link rel="stylesheet" href="styles/body.css">
     </head>
     <body>
-        <div class="intro">
+        <div id="top" class="intro">
             <h1>Donna's Personal Portfolio</h1>
         </div>
 
@@ -165,10 +165,35 @@
                     </table>
                 </section>
 
-                <section id="contact" class="cardWrapper"></section>
+                <section id="contact" class="cardWrapper">
+                    <h2>Contact</h2>
+
+                    <form action="#" method="POST" class="contactForm">
+                        <div class="formGroup">
+                            <label for="formName">Full Name</label>
+                            <input type="text" id="formName" name="name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="formGroup">
+                            <label for="formEmail">Email Address</label>
+                            <input type="email" id="formEmail" name="email" placeholder="janeDoe01@example.com" required>
+                        </div>
+                        <div class="formGroup">
+                            <label for="formMessage">Your Message</label>
+                            <textarea id="formMessage" name="message" rows="5" placeholder="Hey, let's collaborate on a project!" required></textarea>
+                        </div>
+
+                        <div class="buttonWrapper">
+                            <button type="submit" class="submitBtn">Send Message</button>
+                            <button type="reset" class="clearBtn">Clear</button>
+                        </div>
+                    </form>
+                </section>
             </main>
         </div>
 
-        <footer></footer>
+        <footer>
+            <p>&copy; 2026 Donna Sayos. All rights reserved.</p>
+            <a href="#top" class="backToTopBtn">Back to Top &uarr;</a>
+        </footer>
     </body>
 </html>
