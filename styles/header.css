@@ -3,7 +3,6 @@
     justify-content: center;
     color: #fff;
 }
-
 .portfolioHeader {
     display: flex;
     flex-direction: row;
@@ -12,7 +11,7 @@
     background-color: #dfe3ee;
     padding: 10px 20px;
 
-    box-shadow: 0 8px 16px rgba(28, 30, 33, 0.25); /*horizontal offset, vertical offset, blur radius*/
+    box-shadow: 0 8px 16px -4px rgba(28, 30, 33, 0.25); /*horizontal offset, vertical offset, blur radius, spread radius*/
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
 }
@@ -42,18 +41,9 @@
     font-size: 18px;
 }
 
+/* Nav Links */
 .navbar {
     display: flex;
     flex-direction: row;
     gap: 24px;
-}
-a {
-    font-weight: 700;
-    text-decoration: none;
-    color: #1877f2;
-}
-a:hover {
-    color: #166fe5;
-    text-decoration: underline;
-    font-size: 18px;
 }
